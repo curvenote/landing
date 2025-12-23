@@ -1,0 +1,12 @@
+version: 1
+project:
+  title: Curvenote Site
+  description: Welcome to Curvenote Sites
+site:
+  domains:
+    - curvenote-landing.curve.space
+  nav:
+    - title: About
+      url: /about
+    - title: Articles
+      url: /articles
